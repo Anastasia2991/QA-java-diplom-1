@@ -3,7 +3,7 @@ import org.junit.Test;
 import praktikum.Bun;
 
 
-public class ClassBunUnitTest {
+public class BunUnitTest {
 
     @Test
     public void getNameTest(){
